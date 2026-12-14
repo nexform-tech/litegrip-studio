@@ -509,11 +509,3 @@ file is the manual.
 
 This repository follows the shared NEXFORM ROBOTICS standards: the agent operating rules in
 [`.nexform-standards.json`](.nexform-standards.json), Conventional Commits, and automated semantic-release versioning.
-
----
-
-## License
-
-Licensed under the **Apache License 2.0** — see [LICENSE](LICENSE).
-
-Copyright © 2026 NEXFORM ROBOTICS.

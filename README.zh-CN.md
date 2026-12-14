@@ -456,11 +456,3 @@ clone 下来什么都不用装就能跑。**不要改它下面的任何文件**�
 
 本仓库遵循 NEXFORM ROBOTICS 的共享仓库规范：[`.nexform-standards.json`](.nexform-standards.json) 里的智能体作业规则、
 Conventional Commits，以及自动化的 semantic-release 版本号。
-
----
-
-## 许可证
-
-以 **Apache License 2.0** 授权 —— 见 [LICENSE](LICENSE)。
-
-Copyright © 2026 NEXFORM ROBOTICS.
